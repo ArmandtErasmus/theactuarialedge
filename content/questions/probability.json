@@ -1869,5 +1869,21 @@
     "prompt": "What is the probability that in a random permutation of {1,...,6}, the number 6 appears after 5?",
     "answer": "0.5",
     "solution": "In a random permutation, the relative order of any two numbers is equally likely. Thus the probability that 6 appears after 5 is 1 / 2."
-  }
+  },
+  {
+  "id": "probability-121",
+  "subject": "probability",
+  "n": 121,
+  "title": "Expected Number of Heads in Four Tosses",
+  "difficulty": "easy",
+  "topics": [
+    "Expectation & variance",
+    "Discrete distributions"
+  ],
+  "exams": [],
+  "type": "numeric",
+  "prompt": "A fair coin is tossed four times. What is the expected number of heads?",
+  "answer": "2",
+  "solution": "Let $X$ be the number of heads. Each toss has probability $0.5$ of showing heads. By linearity of expectation, $$E[X] = 4 \\times 0.5 = 2.$$"
+}
 ]
